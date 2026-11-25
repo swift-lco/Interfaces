@@ -38,19 +38,11 @@ let package = Package(
             branch: "master"
         ),
         .package(
-            url: "https://github.com/swift-lco/Indentation.git",
-            branch: "master"
-        ),
-        .package(
             url: "https://github.com/swift-lco/ANSI.git",
             branch: "master"
         ),
         .package(
             url: "https://github.com/swift-lco/Arguments.git",
-            branch: "master"
-        ),
-        .package(
-            url: "https://github.com/swift-lco/Difference.git",
             branch: "master"
         ),
         .package(
@@ -69,9 +61,7 @@ let package = Package(
                 .product(name: "Primitives", package: "Primitives"),
                 .product(name: "Schema", package: "Schema"),
                 .product(name: "Macros", package: "Macros"),
-                .product(name: "Indentation", package: "Indentation"),
                 .product(name: "Arguments", package: "Arguments"),
-                .product(name: "Difference", package: "Difference"),
                 .product(name: "Processes", package: "Processes"),
                 .product(name: "Version", package: "Version"),
             ],
