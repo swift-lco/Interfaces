@@ -16,10 +16,6 @@ enum PullCommand: RunnableArgumentCommand {
                 "gm pull",
                 description: "Fast-forward pull the current branch."
             ),
-            example(
-                "gm changes --stat",
-                description: "Inspect local changes before pulling."
-            ),
         ]
     }
 
