@@ -3,8 +3,8 @@ import Interfaces
 import TestFlows
 
 extension InterfacesFlowSuite {
-    static var gitManagerDiffFlow: TestFlow {
-        TestFlow(
+    static var gitManagerDiffFlow: Test {
+        Test(
             "git-manager-diff",
             tags: [
                 "git",

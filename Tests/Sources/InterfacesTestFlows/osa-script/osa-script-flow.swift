@@ -2,8 +2,8 @@ import Interfaces
 import TestFlows
 
 extension InterfacesFlowSuite {
-    static var osaScriptFlow: TestFlow {
-        TestFlow(
+    static var osaScriptFlow: Test {
+        Test(
             "osa-script",
             tags: [
                 "osascript",

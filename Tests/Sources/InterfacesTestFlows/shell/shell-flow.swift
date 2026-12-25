@@ -3,8 +3,8 @@ import Interfaces
 import TestFlows
 
 extension InterfacesFlowSuite {
-    static var shellFlow: TestFlow {
-        TestFlow(
+    static var shellFlow: Test {
+        Test(
             "shell",
             tags: [
                 "process",
@@ -357,7 +357,7 @@ extension InterfacesFlowSuite {
                 case .exited(
                     let code
                 ):
-                    throw TestFlowAssertionFailure(
+                    throw TestAssertionFailure(
                         label: "shell.signal.status",
                         message: "expected signaled status",
                         actual: String(

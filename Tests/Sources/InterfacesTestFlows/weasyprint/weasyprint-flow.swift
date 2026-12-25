@@ -3,8 +3,8 @@ import Interfaces
 import TestFlows
 
 extension InterfacesFlowSuite {
-    static var weasyPrintFlow: TestFlow {
-        TestFlow(
+    static var weasyPrintFlow: Test {
+        Test(
             "weasyprint",
             tags: [
                 "pdf",
@@ -77,7 +77,7 @@ extension InterfacesFlowSuite {
                             fixture.destination.path
                     )
 
-                    throw TestFlowAssertionFailure(
+                    throw TestAssertionFailure(
                         label:
                             "weasyprint.nonzero",
                         message:
@@ -146,7 +146,7 @@ extension InterfacesFlowSuite {
                             fixture.destination.path
                     )
 
-                    throw TestFlowAssertionFailure(
+                    throw TestAssertionFailure(
                         label:
                             "weasyprint.launch",
                         message:

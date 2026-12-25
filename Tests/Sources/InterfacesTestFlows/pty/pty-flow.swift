@@ -4,8 +4,8 @@ import Interfaces
 import TestFlows
 
 extension InterfacesFlowSuite {
-    static var ptyFlow: TestFlow {
-        TestFlow(
+    static var ptyFlow: Test {
+        Test(
             "pty",
             tags: [
                 "process",

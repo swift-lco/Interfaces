@@ -3,8 +3,8 @@ import Interfaces
 import TestFlows
 
 extension InterfacesFlowSuite {
-    static var gitRepoAcquisitionFlow: TestFlow {
-        TestFlow(
+    static var gitRepoAcquisitionFlow: Test {
+        Test(
             "git-repo-acquisition",
             tags: [
                 "git",

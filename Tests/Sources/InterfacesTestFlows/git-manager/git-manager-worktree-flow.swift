@@ -3,8 +3,8 @@ import Interfaces
 import TestFlows
 
 extension InterfacesFlowSuite {
-    static var gitManagerWorktreeFlow: TestFlow {
-        TestFlow(
+    static var gitManagerWorktreeFlow: Test {
+        Test(
             "git-manager-worktree",
             tags: [
                 "git",
